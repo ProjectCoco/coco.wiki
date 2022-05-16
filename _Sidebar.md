@@ -30,12 +30,14 @@
   </li>
 </ul>
 
-### 🏃 Sprint
-- 1차 스프린트 
-- 2차 스프린트
-- 3차 스프린트
-- (기간, FE, BE 할일)
-- (스프린트 회고까지 고려?)
+<details>
+<summary><h3>🏃 Sprint</h3></summary>
+<li>1차 스프린트</li>
+<li>2차 스프린트</li>
+<li>3차 스프린트</li>
+<li>(기간, FE, BE 할일)</li>
+<li>(스프린트 회고까지 고려?)</li>
+</details>
 
 <details>
 <summary><h3>✏️ Daily Scrum</h3></summary>
