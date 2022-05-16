@@ -5,7 +5,7 @@
 <head>
 
 
-### ⏰ Rules
+### [⏰ Rules](https://github.com/ProjectCoco/coco/wiki/%E2%8F%B0-Rules)
 - CoCo Ground Rules
 - Commit Convention
 - Naming Convention
