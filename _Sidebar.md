@@ -37,8 +37,10 @@
 - (기간, FE, BE 할일)
 - (스프린트 회고까지 고려?)
 
-### ✏️ Daily Scrum
-- 220517
-- 220518
-- 220519
-- (Scrum 개인별, Done List, Todo List)
+<details>
+<summary><h3>✏️ Daily Scrum</h3></summary>
+<li>220517</li>
+<li>220518</li>
+<li>220519</li>
+<li>(Scrum 개인별, Done List, Todo List)</li>
+</details>
