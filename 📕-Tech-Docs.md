@@ -6,7 +6,6 @@
 - TypeScript 
 - styled-components
 - Recoil 
-- react-router-dom 
 
 ### BackEnd
 
