@@ -9,3 +9,48 @@
 |[정혜선](https://github.com/seonnn)|프론트엔드|||
 |[정환민](https://github.com/JEONGHWANMIN)|프론트엔드|||
 |[이민우](https://github.com/Minoolian)|백엔드|<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white"> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white">||
+
+## 폴더 구조
+### 프론트엔드
+```
+frontend
+├── package-lock.json
+├── package.json
+├── tsconfig.json
+└── src
+    ├── components
+    ├── dummys
+    ├── hooks (예정)
+    ├── lib (예정)
+    ├── pages
+    ├── recoil (예정)
+    └── utils
+```
+### 백엔드
+```
+src
+├── test
+|   └── java
+|       └── coco
+└── main
+    ├── java
+    |   ├── controller
+    |   └── CocoApplication
+    └── resources
+```
+## Getting Started
+### Frontend
+#### 실행
+```
+# development
+$ cd frontend
+$ npm install
+$ npm run start
+```
+### Backend
+#### 실행
+```
+# development
+```
+## 주요문서
+
