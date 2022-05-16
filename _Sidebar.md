@@ -31,7 +31,7 @@
 </ul>
 
 <details>
-<summary>[<h3>🏃 Sprint</h3>](https://github.com/ProjectCoco/coco/wiki/%F0%9F%8F%83-Sprint)</summary>
+[<summary><h3>🏃 Sprint</h3></summary>](https://github.com/ProjectCoco/coco/wiki/%F0%9F%8F%83-Sprint)
 <li>1차 스프린트</li>
 <li>2차 스프린트</li>
 <li>3차 스프린트</li>
