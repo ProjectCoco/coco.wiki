@@ -2,11 +2,12 @@
 
 ### FrontEnd 
 
-- React 
-- TypeScript
-- styled-components
-- Recoil
+- React (18.1.0)
+- TypeScript (4.6.4)
+- styled-components(5.3.5)
+- Recoil ()
+- react-router-dom (6.3.0)
 
 ### BackEnd
 
-- Spring-boot
+- Spring-boot (2.6.7)
