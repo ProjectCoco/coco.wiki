@@ -1,19 +1,34 @@
 ### [🏡 Home](https://github.com/ProjectCoco/coco/wiki)
+
 ### 🎫 Project KhanBan
+
+<head>
+
+
 ### ⏰ Rules
 - Our CoCo ground rule
 - commit convention
 - naming convention
 - Branch Naming
+
 ### 📕 Tech Docs
-- 기술 스택 (FE, BE 자유롭게)
-- 개발 방법론 (Agile 방법론에 관해, 스프린트, 에픽, 스토리, 태스크, 백로그)
-- Document 
-  - ERD
-  - API Specification
-  - Router Menual
-  - ETC 
-  - (기타 자유롭게 기술에 관한것, Trouble shooting한 문제에 대해?)
+<ul style='list-style: none'>
+  <li>기술 스택 (FE, BE 자유롭게)</li>
+  <li>개발 방법론 (Agile 방법론에 관해, 스프린트, 에픽, 스토리, 태스크, 백로그)</li>
+  <li>
+    <details>
+      <summary>Document</summary>
+      <div markdown="1">
+        <ul>      
+          <li>ERD</li>
+          <li>API Specification</li>
+          <li>Router Menual</li>
+          <li>ETC</li>
+          <li>(기타 자유롭게 기술에 관한것, Trouble shooting한 문제에 대해?)</li>
+    </details>
+    </div>
+  </li>
+</ul>
 
 ### 🏃 Sprint
 - 1차 스프린트 
