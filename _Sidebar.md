@@ -41,8 +41,8 @@
 
 <details>
 <summary><h3>✏️ Daily Scrum</h3></summary>
-<li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220516">220516</a></li>
+<li>220517</li>
 <li>220518</li>
-<li>220519</li>
 <li>(Scrum 개인별, Done List, Todo List)</li>
 </details>
