@@ -13,7 +13,7 @@
 
 ### [📕 Tech Docs](https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs)
 <ul style='list-style: none'>
-  <li><a href="https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs#frontend">기술 스택 (FE, BE)<a></li>
+  <li><a href="https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs#frontend">기술 스택 (FE, BE)</a></li>
   <li>개발 방법론 (Agile 방법론에 관해, 스프린트, 에픽, 스토리, 태스크, 백로그)</li>
   <li>
     <details>
@@ -22,7 +22,7 @@
         <ul>      
           <li>ERD</li>
           <li>API Specification</li>
-          <li>Router Menual</li>
+          <li><a href="https://github.com/ProjectCoco/coco/wiki/Router-Menual">Router Menual</a></li>
           <li>ETC</li>
           <li>(기타 자유롭게 기술에 관한것, Trouble shooting한 문제에 대해?)</li>
     </details>
