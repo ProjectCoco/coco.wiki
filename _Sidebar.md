@@ -1,6 +1,6 @@
 ### [🏡 Home](https://github.com/ProjectCoco/coco/wiki)
 
-### 🎫 Project KhanBan
+### [🎫 Project KhanBan](https://github.com/orgs/ProjectCoco/projects/4/views/2)
 
 <head>
 
