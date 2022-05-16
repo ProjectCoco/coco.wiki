@@ -6,9 +6,9 @@
 
 
 ### ⏰ Rules
-- Our CoCo ground rule
-- commit convention
-- naming convention
+- CoCo Ground Rules
+- Commit Convention
+- Naming Convention
 - Branch Naming
 
 ### 📕 Tech Docs
