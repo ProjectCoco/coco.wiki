@@ -31,7 +31,7 @@
 </ul>
 
 <details>
-<summary><h3>🏃 Sprint</h3></summary>
+<summary><strong>🏃 Sprint</strong></summary>
 <li>1차 스프린트</li>
 <li>2차 스프린트</li>
 <li>3차 스프린트</li>
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><h3>✏️ Daily Scrum</h3></summary>
+<summary><strong>✏️ Daily Scrum<strong></summary>
 <li>220517</li>
 <li>220518</li>
 <li>220519</li>
