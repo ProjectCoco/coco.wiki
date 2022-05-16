@@ -4,7 +4,7 @@
 
 |멤버|담당|기술스택|포부|
 |:--|:--|:--|:--|
-|[그래프](https://github.com/5witchkr)|백엔드|<img src="https://img.shields.io/badge/Spring-007396?style=for-the-badge&logo=Spring&logoColor=white">|올해안에 앱서비스하기|
+|[그래프](https://github.com/5witchkr)|백엔드|<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white">|<img src="https://img.shields.io/badge/Nestjs-007396?style=for-the-badge&logo=Nest&logoColor=white">|올해안에 앱서비스하기|
 |[이종호](https://github.com/devfrank9)|프론트엔드|<img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">|원피스 완결 전에 오픈소스 컨트리뷰터 달기|
 |[정혜선](https://github.com/seonnn)||||
 |[정환민](https://github.com/JEONGHWANMIN)||||
