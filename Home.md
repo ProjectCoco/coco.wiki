@@ -1,3 +1,5 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=CoCo.&fontSize=90)
+
 ## Team CoCo
 
 |멤버|담당|기술스택|포부|
