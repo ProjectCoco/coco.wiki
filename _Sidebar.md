@@ -12,10 +12,10 @@
 - Branch Naming
 
 ### [📕 Tech Docs](https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs)
-<ul>
+<ul style='list-style: none'>
   <li><a href="https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs#frontend">기술 스택 (FE, BE)</a></li>
   <li>개발 방법론 (Agile 방법론에 관해, 스프린트, 에픽, 스토리, 태스크, 백로그)</li>
-  <li style='list-style: none'>
+  <li>
     <details>
       <summary>Document</summary>
       <div markdown="1">
