@@ -32,7 +32,7 @@
 
 <details>
 <summary><h3>🏃 Sprint</h3></summary>
-<li>1차 스프린트</li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/1차-스프린트">1차 스프린트</li>
 <li>2차 스프린트</li>
 <li>3차 스프린트</li>
 <li>(기간, FE, BE 할일)</li>
