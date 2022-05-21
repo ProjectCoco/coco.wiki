@@ -10,6 +10,7 @@
 - Commit Convention
 - Naming Convention
 - Branch Naming
+- [Frontend Convention](https://github.com/ProjectCoco/coco/wiki/_new)
 
 ### [📕 Tech Docs](https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs)
 <ul style='list-style: none'>
