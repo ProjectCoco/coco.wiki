@@ -42,5 +42,7 @@
 <summary><h3>✏️ Daily Scrum</h3></summary>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220516">220516</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
-<li>220518</li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
 </details>
