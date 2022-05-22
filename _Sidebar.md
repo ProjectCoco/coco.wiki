@@ -45,5 +45,4 @@
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220516">220516</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
 <li>220518</li>
-<li>(Scrum 개인별, Done List, Todo List)</li>
 </details>
