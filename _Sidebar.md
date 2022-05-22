@@ -36,8 +36,6 @@
 <li><a href="https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">5월 스프린트</li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/6%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">6월 스프린트</li>
 <li>7월 스프린트</li>
-<li>(기간, FE, BE 할일)</li>
-<li>(스프린트 회고까지 고려?)</li>
 </details>
 
 <details>
