@@ -31,11 +31,10 @@
   </li>
 </ul>
 
-<details>
-<summary><h3>🏃 Sprint</h3></summary>
-<li><a href="https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">5월 스프린트</li>
-<li><a href="https://github.com/ProjectCoco/coco/wiki/6%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">6월 스프린트</li>
-<li>7월 스프린트</li>
+### 🏃 Sprint
+[5월 스프린트]("https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8")
+[6월 스프린트]("https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8")
+[7월 스프린트]("https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8")
 </details>
 
 <details>
