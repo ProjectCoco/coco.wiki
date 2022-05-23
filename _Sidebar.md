@@ -8,8 +8,7 @@
 ### [⏰ Rules](https://github.com/ProjectCoco/coco/wiki/%E2%8F%B0-Rules)
 - [CoCo Ground Rules](https://github.com/ProjectCoco/coco/wiki/CoCo-Ground-Rules)
 - [Commit Convention](https://github.com/ProjectCoco/coco/wiki/Commit-Convention)
-- Naming Convention
-- Branch Naming
+- [Branch Naming](https://github.com/ProjectCoco/coco/wiki/Branch-Naming)
 - [Frontend Convention](https://github.com/ProjectCoco/coco/wiki/Frontend-Convention)
 
 ### [📕 Tech Docs](https://github.com/ProjectCoco/coco/wiki/%F0%9F%93%95-Tech-Docs)
