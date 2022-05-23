@@ -10,9 +10,9 @@
 
 ![image](https://user-images.githubusercontent.com/44282342/169767254-51203053-a020-46e1-b72a-f21cccfe5b27.png)
 
-Agile 방법론 중 하나로 **일정한 주기(Sprint)** 를 기준으로 개발을 반복한다.
+* Agile 방법론 중 하나로 **일정한 주기(Sprint)** 를 기준으로 개발을 반복한다.
 
-"총 할일의 목록(Product Backlog)"과 "스프린트 내에 해야할 일의 목록(Sprint Backlog)"을 결정하여 매 스프린트마다 결과물을 산출해야한다.
+* "총 할일의 목록(Product Backlog)"과 "스프린트 내에 해야할 일의 목록(Sprint Backlog)"을 결정하여 매 스프린트마다 결과물을 산출해야한다.
 
 # CoCo Team에서의 적용
 
