@@ -1,4 +1,5 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=CoCo.&fontSize=90)
+
+<p align="center"><img src="https://user-images.githubusercontent.com/65848374/169778024-b60a6f5f-336a-423f-a6f5-a7feb8924ebe.png"></p>
 
 ## Team CoCo
 
