@@ -62,7 +62,8 @@ $ npm run start
 ### Backend
 #### 실행
 ```
-# development
+./gradlew build
+java -jar build/libs/coco-*-SNAPSHOT.jar
 ```
 ## 주요문서
 
