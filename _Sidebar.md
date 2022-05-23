@@ -14,7 +14,7 @@
 ### 📕 Tech Docs
 <ul style='list-style: none'>
   <li><a href=https://github.com/ProjectCoco/coco/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D>기술 스택 (FE, BE)</a></li>
-  <li>개발 방법론 (Agile 방법론에 관해, 스프린트, 에픽, 스토리, 태스크, 백로그)</li>
+  <li><a href=https://github.com/ProjectCoco/coco/wiki/Agile-%EB%B0%A9%EB%B2%95%EB%A1%A0>개발 방법론</a></li>
   <li>
     <details>
       <summary>Document</summary>
