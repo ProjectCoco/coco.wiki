@@ -8,7 +8,7 @@
 ### ⏰ Rules
 - [CoCo Ground Rules](https://github.com/ProjectCoco/coco/wiki/CoCo-Ground-Rules)
 - [Commit Convention](https://github.com/ProjectCoco/coco/wiki/Commit-Convention)
-- [Feature Branch Naming](https://github.com/ProjectCoco/coco/wiki/Branch-Naming)
+- [Feature Branch Naming](https://github.com/ProjectCoco/coco/wiki/Feature-Branch-Naming)
 - [Frontend Convention](https://github.com/ProjectCoco/coco/wiki/Frontend-Convention)
 
 ### 📕 Tech Docs
