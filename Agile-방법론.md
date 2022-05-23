@@ -25,4 +25,4 @@ Agile 방법론 중 하나로 **일정한 주기(Sprint)** 를 기준으로 개�
 3. (1)과 함께 지난 Sprint 점검 및 회고
 
 > **Product Backlog** => Issues  
-> **Sprint Backlog** => ScrumBoard (Projects)
+> **Sprint Backlog** => Scrumboard (Projects)
