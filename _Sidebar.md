@@ -39,7 +39,7 @@
 <ul>
 <li>
 <details>
-<summary>202205</summary>
+<summary>22년05월</summary>
 <ul>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220516">220516</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
@@ -62,13 +62,13 @@
 </li>
 <li>
 <details>
-<summary>202206</summary>
+<summary>22년06월</summary>
 <ul>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220601">220601</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220602">220602</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220603</a></li>
-<li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220604</a></li>
-<li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220605</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220604">220604</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220605">220605</a></li>
 </ul>
 </details>
 </li>
