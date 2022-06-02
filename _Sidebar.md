@@ -35,8 +35,12 @@
 * [6월 스프린트](https://github.com/ProjectCoco/coco/wiki/6%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 * [7월 스프린트](https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
+### ✏️ Daily Scrum
+<ul>
+<li>
 <details>
-<summary><h3>✏️ Daily Scrum</h3></summary>
+<summary>202205</summary>
+<ul>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220516">220516</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220517">220517</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220518">220518</a></li>
@@ -53,7 +57,20 @@
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220529">220529</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220530">220530</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220531">220531</a></li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary>202206</summary>
+<ul>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220601">220601</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220602">220602</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220603</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220604</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220605</a></li>
+</ul>
 </details>
+</li>
+</details>
+</ul>
