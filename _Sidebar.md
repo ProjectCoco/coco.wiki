@@ -15,7 +15,7 @@
 <ul>
   <li><a href=https://github.com/ProjectCoco/coco/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D>기술 스택 (FE, BE)</a></li>
   <li><a href=https://github.com/ProjectCoco/coco/wiki/Agile-%EB%B0%A9%EB%B2%95%EB%A1%A0>개발 방법론</a></li>
-<li><a href=https://github.com/ProjectCoco/coco/wiki/TechStack-Chice>Tech Chice ?</a></li>
+<li><a href=https://github.com/ProjectCoco/coco/wiki/TechStack-choice>Tech Chice ?</a></li>
   <li>
     <details>
       <summary>Document</summary>
