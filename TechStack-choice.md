@@ -2,7 +2,7 @@
 
 ### React 
 
-### recoil
+### Recoil
 
 ### Axios vs Fetch
 
@@ -11,7 +11,7 @@
 자동으로 json형식으로 
 반환되기 때문에 개발자 편의성이 용이하고 , XSRF 라는 보안 기술도 적용이 되어 있기 때문에 더 용이하다고 판단 하에 Axios를 사용하게 되었다. 
 
-### toast-ui 
+### Toast-ui 
 
 ### Styled-component
 
