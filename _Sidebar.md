@@ -69,6 +69,7 @@
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220603">220603</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220604">220604</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/220605">220605</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/220605">220606</a></li>
 </ul>
 </details>
 </li>
