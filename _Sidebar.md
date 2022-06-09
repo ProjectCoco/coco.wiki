@@ -22,7 +22,7 @@
       <div markdown="1">
         <ul>      
           <li>ERD</li>
-          <li>API Specification</li>
+          <li><a href="https://documenter.getpostman.com/view/19472836/Uz5MEYnT">API Specification</a></li>
           <li><a href="https://github.com/ProjectCoco/coco/wiki/Router-Menual">Router Menual</a></li>
           <li>ETC</li>
           <li>(기타 자유롭게 기술에 관한것, Trouble shooting한 문제에 대해?)</li>
