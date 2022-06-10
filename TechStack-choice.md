@@ -20,6 +20,8 @@
 
 ### Toast-ui 
 
+게시글 기능 구현을 위해 WYSIWYG 라이브러리를 도입하기로 결정한 후 React-Quill, React-Draft-Wysiwyg, TOAST UI Editor 세 가지를 비교하였습니다. 그 중 TOAST UI Editor의 UI가 사이트와 가장 적합하고, 사용자가 자유롭게 WYSIWYG, MarkDown 모드를 선택하여 게시글을 작성할 수 있도록 구현되어 있어 선택하게 되었습니다.
+
 ### Styled-component
 css 값들을 상태에 따라 핸들링하기 용이 하고,
 태그에 스타일을 담아 컴포넌트화 시켜서 가독성이 좋아집니다.
