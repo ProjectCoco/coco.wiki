@@ -36,7 +36,7 @@
 * [7월 스프린트](https://github.com/ProjectCoco/coco/wiki/5%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 <details>
-<summary><h3><del>✏️ Daily Scrum (Deprecated)</del></h3></summary>
+<summary><h3><del>✏️ Daily Scrum</del> (Deprecated)</h3></summary>
 <ul>
 <li>
 <details>
