@@ -21,7 +21,6 @@
       <summary>Document</summary>
       <div markdown="1">
         <ul>      
-          <li>ERD</li>
           <li><a href="https://documenter.getpostman.com/view/19472836/Uz5MEYnT">API Specification</a></li>
           <li><a href="https://github.com/ProjectCoco/coco/wiki/Router-Menual">Router Menual</a></li>
           <li><a href="">REST API Design</a></li>
