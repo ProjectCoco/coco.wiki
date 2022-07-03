@@ -18,7 +18,9 @@
 
 1. Sprint 회의를 통한 Backlog 작성
 
-2. Daily Scrum 작성으로 진행 상황 및 개인 컨디션 점검
+&nbsp;&nbsp;&nbsp;2\. <del>Daily Scrum 작성으로 진행 상황 및 개인 컨디션 점검</del> 
+
+2. 한 Sprint 주기동안 작업한 사항을 Weekly Scrum에 작성 (06. 24 스프린트 진행 시 Scrum에 Project 진행 관련 사항만 작성하기로 논의 후 변경)
 
 3. (1)과 함께 지난 Sprint 점검 및 회고
 
