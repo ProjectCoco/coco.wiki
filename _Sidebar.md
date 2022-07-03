@@ -35,10 +35,14 @@
 * [6월 스프린트](https://github.com/ProjectCoco/coco/wiki/6%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 * [7월 스프린트](https://github.com/ProjectCoco/coco/wiki/7%EC%9B%94-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
-### ✏️ Weekly Scrum
-
 <details>
-<summary><h3><del>✏️ Daily Scrum</del> (Deprecated)</h3></summary>
+<summary><h3>✏️ Weekly Scrum</h3></summary>
+<ul>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/">6월 5주차 (06.24 ~ 06.30)</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/">7월 1주차 (07.01 ~ 07.07)</a></li>
+<li>
+<details>
+<summary>Daily Scrum (~ 06.17)</summary>
 <ul>
 <li>
 <details>
@@ -88,5 +92,8 @@
 </details>
 </li>
 </details>
+</ul>
+</details>
+</li>
 </ul>
 </details>
