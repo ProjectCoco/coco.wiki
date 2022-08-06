@@ -42,6 +42,8 @@
 <li><a href="https://github.com/ProjectCoco/coco/wiki/7월 1주차 (07.01 ~ 07.07)">7월 1주차 (07.01 ~ 07.07)</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/7월 2주차 (07.08 ~ 07.14)">7월 2주차 (07.08 ~ 07.14)</a></li>
 <li><a href="https://github.com/ProjectCoco/coco/wiki/7월 3주차 (07.15 ~ 07.21)">7월 3주차 (07.15 ~ 07.21)</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/7월 4주차 (07.22 ~ 07.28)">7월 4주차 (07.22 ~ 07.28)</a></li>
+<li><a href="https://github.com/ProjectCoco/coco/wiki/8월 1주차 (07.29 ~ 08.04)">8월 1주차 (07.29 ~ 08.04)</a></li>
 <li>
 <details>
 <summary>Daily Scrum (~ 06.17)</summary>
