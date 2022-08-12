@@ -14,6 +14,9 @@
 
 ## 기능 개발
 * [ ] 빌드, 배포 pipeline
+
 * [x] OAuth2 도입
+
 * [ ] 검색/필터기능 (Specification)
+
 * [ ] 반응추가
