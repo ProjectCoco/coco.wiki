@@ -24,6 +24,7 @@
           <li><a href="https://documenter.getpostman.com/view/19472836/Uz5MEYnT">API Specification</a></li>
           <li><a href="https://github.com/ProjectCoco/coco/wiki/Router-Menual">Router Menual</a></li>
           <li><a href="">REST API Design</a></li>
+          <li><a href="https://github.com/ProjectCoco/coco/wiki/Coco-Direction">Coco Direction</a></li>
     </details>
     </div>
   </li>
